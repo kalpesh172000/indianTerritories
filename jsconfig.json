@@ -1,9 +1,14 @@
 {
-  "compilerOptions": {
-    "target": "ES6",
-    "checkJs": false,
-    "allowJs": true
-  },
-  "exclude": ["node_modules"],
-  "include": ["./**/*"]
+    "compilerOptions": {
+        "target": "ES6",
+        "checkJs": true,
+        "allowJs": true,
+        "strict": false
+    },
+    "exclude": [
+        "node_modules"
+    ],
+    "include": [
+        "./**/*"
+    ]
 }

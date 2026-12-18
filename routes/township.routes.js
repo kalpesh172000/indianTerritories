@@ -8,5 +8,6 @@ router.get("/alive", alive);
 router.get("/states", states);
 router.get("/districts", districts);
 router.get("/towns", towns);
+console.log(a);
 
 export default router;

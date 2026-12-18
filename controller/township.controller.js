@@ -2,9 +2,12 @@ import { success, error, errCatcher } from "../config/apiResponse.js";
 import { States, Districts, Towns } from "../models/township.model.js";
 import upTime from "../config/upTime.js";
 import logger from "../config/logger.js";
-import pool from "../config/db.js";
 import codeValidator from "../utils/codevalidator.js";
 
+/**
+ * @param {import("express").Request} req
+ * @param {import("express").Response} res
+ */
 export const alive = (req, res) => {
     if (req.method != "GET") {
         res.status(405).json(
@@ -22,6 +25,10 @@ export const alive = (req, res) => {
     }
 };
 
+/**
+ * @param {import("express").Request} req
+ * @param {import("express").Response} res
+ */
 export const states = async (req, res) => {
     if (req.method != "GET") {
         res.status(405).json(
@@ -43,6 +50,10 @@ export const states = async (req, res) => {
     }
 };
 
+/**
+ * @param {import("express").Request} req
+ * @param {import("express").Response} res
+ */
 export const districts = async (req, res) => {
     if (req.method != "GET") {
         res.status(405).json(
@@ -73,6 +84,10 @@ export const districts = async (req, res) => {
     }
 };
 
+/**
+ * @param {import("express").Request} req
+ * @param {import("express").Response} res
+ */
 export const towns = async (req, res) => {
     if (req.method != "GET") {
         res.status(405).json(
